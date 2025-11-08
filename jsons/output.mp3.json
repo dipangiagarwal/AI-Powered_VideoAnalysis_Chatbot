@@ -1,0 +1,2483 @@
+{
+    "chunks": [
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 0.0,
+            "end": 5.0,
+            "text": " Our next speaker is Professor Luca D'Antonio from MIT."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 5.0,
+            "end": 10.0,
+            "text": " Luca has a PhD from UC Berkeley in 2003."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 10.0,
+            "end": 13.0,
+            "text": " Luca has been working on many research areas,"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 13.0,
+            "end": 18.0,
+            "text": " spanning from numerical techniques to deep neural network-based applications."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 18.0,
+            "end": 24.0,
+            "text": " Today he is going to talk about how to quantify the lack of robustness in deep neural networks."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 24.0,
+            "end": 25.0,
+            "text": " Let's welcome."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 30.0,
+            "end": 44.0,
+            "text": " Thank you."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 44.0,
+            "end": 47.0,
+            "text": " Thank you, Sajjad, for the kind introduction."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 47.0,
+            "end": 54.0,
+            "text": " So, first and most importantly, I would like to acknowledge the very crucial contributions of my senior graduate student,"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 55.0,
+            "end": 57.0,
+            "text": " Sui Wei Lili."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 57.0,
+            "end": 60.0,
+            "text": " Lili could not be here. She's traveling internationally."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 60.0,
+            "end": 64.0,
+            "text": " I really wanted her to be able to present her work."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 64.0,
+            "end": 69.0,
+            "text": " I would also like to acknowledge the precious contribution of my collaborators at IBM."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 69.0,
+            "end": 71.0,
+            "text": " Sajjad is one of them, Pin Yu."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 71.0,
+            "end": 80.0,
+            "text": " A lot of other collaborators, students, colleagues, funding from IBM AI Lab and MIT Quest for Artificial Intelligence."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 84.0,
+            "end": 88.0,
+            "text": " I have to apologize. I could not attend the beginning of this session."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 88.0,
+            "end": 95.0,
+            "text": " What I have to say, I'm guessing, is not going to be that different from what some talks had to say at the very beginning."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 95.0,
+            "end": 101.0,
+            "text": " I have seen my colleague, Alexander Magri, giving fantastic talks before."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 101.0,
+            "end": 109.0,
+            "text": " I have to say that I agree on everything that he says, and you probably recognize a lot of the things that he said in my talk."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 109.0,
+            "end": 114.0,
+            "text": " That is to say that, you know, it's the last session. It's the last talk."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 114.0,
+            "end": 118.0,
+            "text": " I will not be offended if you decided to start your weekend early."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 118.0,
+            "end": 127.0,
+            "text": " I've also decided to target a different audience, at least a different audience than what I've seen done in other talks at this conference."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 127.0,
+            "end": 133.0,
+            "text": " A non-technical audience, because, as you can see, my title is a question."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 134.0,
+            "end": 139.0,
+            "text": " And I think that when it comes to this topic, the questions are more important than the answers."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 139.0,
+            "end": 148.0,
+            "text": " And that is because I, myself, my group, and probably a lot of people in the community, if not all of us, still don't have very clear answers."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 148.0,
+            "end": 154.0,
+            "text": " So I'm going to keep it high level. It's also good, because right before lunch, a lot of math might be problematic."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 155.0,
+            "end": 165.0,
+            "text": " So here's our good friend, the neural network, a collection of neurons with weights and activation functions that you can use to do pretty much anything these days."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 165.0,
+            "end": 169.0,
+            "text": " But, for example, they can be used to do image classification."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 169.0,
+            "end": 174.0,
+            "text": " We know that performance gets better and better the more training data you have."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 174.0,
+            "end": 179.0,
+            "text": " We've heard this a million times. Here's one more time from me."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 179.0,
+            "end": 183.0,
+            "text": " But how many times do you stop thinking about what it means, performance?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 183.0,
+            "end": 186.0,
+            "text": " What people actually measure?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 186.0,
+            "end": 189.0,
+            "text": " A lot of my talk is about what should we measure?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 189.0,
+            "end": 199.0,
+            "text": " So what typically is measured is the number of errors or the percentage of errors, especially when compared to what a human could do."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 199.0,
+            "end": 204.0,
+            "text": " And maybe 20 years ago, things were not going very well for neural networks."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 204.0,
+            "end": 208.0,
+            "text": " Yes, they've been around for 20 years for those of you that were not born at that time."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 208.0,
+            "end": 217.0,
+            "text": " Maybe a human could do 95% accuracy, meaning number of correct guesses or classifications out of 100."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 217.0,
+            "end": 224.0,
+            "text": " And a neural network might be able to do only 30%, 40%, 50%, I don't know, something like that."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 224.0,
+            "end": 226.0,
+            "text": " Things kept getting better and better."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 226.0,
+            "end": 231.0,
+            "text": " Eventually, they saturated. I apologize for the contrast here, not very visible."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 231.0,
+            "end": 243.0,
+            "text": " But again, fortunately, if you're an optimistic, maybe not so fortunately, if you're like me, more of a skeptical person, things started getting better again."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 243.0,
+            "end": 254.0,
+            "text": " So much better, meaning again, number of errors or percentage error that we started getting better than humans."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 254.0,
+            "end": 265.0,
+            "text": " So out of 100, a very highly performant deep neural network could, for example, get 99 things right, just make one mistake."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 265.0,
+            "end": 268.0,
+            "text": " A human still 95%, so five mistakes."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 268.0,
+            "end": 270.0,
+            "text": " So what do you choose?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 270.0,
+            "end": 275.0,
+            "text": " Well, of course, we choose the deep neural network for any of our decision making from now on."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 275.0,
+            "end": 279.0,
+            "text": " So they are quickly becoming what I would call our hero."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 280.0,
+            "end": 290.0,
+            "text": " The neural network is coming to do everything for us, as I was mentioning before, from image classification to object detection to natural language processing."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 290.0,
+            "end": 301.0,
+            "text": " So already, most of us are dreaming to have them drive our cars, hire our people, invest in the stock market for us, so on and so forth."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 301.0,
+            "end": 307.0,
+            "text": " But I would like to bring back the question that I mentioned before, what does it mean to be better?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 308.0,
+            "end": 319.0,
+            "text": " And what I mentioned before is something that will highlight a dark side of our hero, potentially, or at least let's have some questions about this."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 321.0,
+            "end": 326.0,
+            "text": " So what we count is the number of errors."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 327.0,
+            "end": 330.0,
+            "text": " But do we ever stop and look at those errors?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 331.0,
+            "end": 333.0,
+            "text": " I would like to stop and look at those errors."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 334.0,
+            "end": 342.0,
+            "text": " So, for instance, yes, it's true that this very highly performant deep neural network makes very few errors."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 342.0,
+            "end": 353.0,
+            "text": " But, well, I don't know, that one error that they make, maybe that's a very difficult case and no human would ever make a good classification on that specific input."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 354.0,
+            "end": 355.0,
+            "text": " Okay?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 355.0,
+            "end": 364.0,
+            "text": " Or maybe there are very few humans that would be able to guess it right on those specific cases that a deep neural network gets wrong."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 364.0,
+            "end": 379.0,
+            "text": " But how would you react right now if I were to give you examples of errors that the deep neural network makes very highly performant and no human on earth would ever make an error on that specific input?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 379.0,
+            "end": 382.0,
+            "text": " Specific input is the key word here, specific input."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 383.0,
+            "end": 387.0,
+            "text": " So we should actually try to look at those."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 388.0,
+            "end": 396.0,
+            "text": " And also how about, okay, maybe we just stick with errors that both the deep neural network and the human make."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 397.0,
+            "end": 400.0,
+            "text": " Can we look at how big those errors are?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 401.0,
+            "end": 408.0,
+            "text": " So what if a human, yes, makes an error, but it's not that big?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 408.0,
+            "end": 413.0,
+            "text": " Well, a deep neural network makes a huge mistake on that specific case."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 413.0,
+            "end": 415.0,
+            "text": " How would you react in that case?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 415.0,
+            "end": 416.0,
+            "text": " What would you prefer?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 416.0,
+            "end": 418.0,
+            "text": " These are questions we should ask."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 418.0,
+            "end": 420.0,
+            "text": " And they go beyond math, in my opinion."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 423.0,
+            "end": 428.0,
+            "text": " All right, so let me start digging in and show you some images."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 428.0,
+            "end": 432.0,
+            "text": " You probably, if you are in the community, you have seen all of these images and you have seen where I'm going."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 432.0,
+            "end": 437.0,
+            "text": " If you were in a Madrid task, a talk today, you know where I'm going."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 437.0,
+            "end": 441.0,
+            "text": " But don't need to answer, just answer to yourself what you think this is."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 443.0,
+            "end": 446.0,
+            "text": " I'm guessing that a lot of you might conclude this is an ostrich."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 446.0,
+            "end": 447.0,
+            "text": " Good for you."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 447.0,
+            "end": 450.0,
+            "text": " The first time I saw it, I wasn't really sure, maybe because I'm not a native speaker."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 450.0,
+            "end": 452.0,
+            "text": " It's about the language as well."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 452.0,
+            "end": 455.0,
+            "text": " But definitely I was able to conclude it's some kind of bird."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 456.0,
+            "end": 462.0,
+            "text": " And no question in my mind, and most likely no question in anybody's mind in this audience, this is at least an animal."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 463.0,
+            "end": 465.0,
+            "text": " Well, good for us."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 465.0,
+            "end": 470.0,
+            "text": " The highly performant deep neural network agrees completely with us and extremely confident tells us it's an ostrich."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 472.0,
+            "end": 473.0,
+            "text": " What about this one?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 476.0,
+            "end": 480.0,
+            "text": " Well, if you ask me, I would tell you, well, now that I learned that that's an ostrich, this is an ostrich too."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 480.0,
+            "end": 482.0,
+            "text": " Actually, it seems like it's the same ostrich to me."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 482.0,
+            "end": 496.0,
+            "text": " How would you react if I told you that that same highly performant deep neural network that gets fewer errors than humans tells me it's a unicycle?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 498.0,
+            "end": 506.0,
+            "text": " Particularly concerned about the fact that it's not even the mistake this neural network makes, this superhuman deep neural network makes a mistake."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 507.0,
+            "end": 509.0,
+            "text": " And it makes a mistake that it's not even another kind of bird."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 509.0,
+            "end": 511.0,
+            "text": " It's not even an animal."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 511.0,
+            "end": 512.0,
+            "text": " It's a unicycle."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 512.0,
+            "end": 513.0,
+            "text": " It's not even an animal."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 515.0,
+            "end": 516.0,
+            "text": " So I'm upset about this."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 517.0,
+            "end": 519.0,
+            "text": " I'm also upset about the second thing."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 519.0,
+            "end": 529.0,
+            "text": " If you look at the last neuron, the last layer that is responsible for this assertion, corresponds to an ostrich, it's happily firing, extremely confident, just as confidently as before that that's an ostrich."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 529.0,
+            "end": 532.0,
+            "text": " And turning to the fact that it's a human, it's a human."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 532.0,
+            "end": 535.0,
+            "text": " It's extremely confident, just as confidently as before that that's an ostrich."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 535.0,
+            "end": 547.0,
+            "text": " And to me, there's nothing worse when you're trying to build trust than someone who says something wrong extremely confidently and thinking they're right."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 548.0,
+            "end": 549.0,
+            "text": " That's very upsetting."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 550.0,
+            "end": 555.0,
+            "text": " Or at least, it doesn't make me want to trust that thing or person or whatever that is."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 557.0,
+            "end": 559.0,
+            "text": " All right, I said a lot of negative things about deep neural network."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 559.0,
+            "end": 561.0,
+            "text": " It's about time I say something positive."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 562.0,
+            "end": 563.0,
+            "text": " So let me try to defend this."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 564.0,
+            "end": 585.0,
+            "text": " Well, this is the very, very clever work of some extremely gifted hacker that had managed to get information, inside information on that specific deep neural network, and knows the structure, knows the number of layers, knows the coefficients, knows everything about that neural network, and is able to exploit very cleverly all of those things."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 586.0,
+            "end": 587.0,
+            "text": " This is called an attack."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 588.0,
+            "end": 590.0,
+            "text": " All right, so it's not something that happens every day."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 591.0,
+            "end": 593.0,
+            "text": " You need a hacker that has all of this information."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 598.0,
+            "end": 602.0,
+            "text": " This means that the people that started worrying about this are the security people."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 603.0,
+            "end": 613.0,
+            "text": " Because there's an attacker, there's a hacker, and they started thinking about what can happen, for example, if your self-driving car gets hacked and it doesn't recognize stop signs anymore."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 614.0,
+            "end": 618.0,
+            "text": " If someone tries to kill you or something, well, this could be one way."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 619.0,
+            "end": 620.0,
+            "text": " Unlikely, but possible."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 621.0,
+            "end": 623.0,
+            "text": " What if your Siri doesn't recognize what you're saying?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 624.0,
+            "end": 632.0,
+            "text": " Because a hacker, again, gets in and has access to everything inside the deep neural network of your Siri phone or whatever you're using."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 633.0,
+            "end": 645.0,
+            "text": " People started designing glasses that you can wear, and deep neural network will think that this man here is actually this woman over here, just because they're wearing those special glasses."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 647.0,
+            "end": 659.0,
+            "text": " Students here at MIT were able to take a living animal like this turtle and just paint something over it and make deep neural network think that that's confidently a rifle."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 660.0,
+            "end": 663.0,
+            "text": " So it's not just an image problem where you change a few pixels."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 665.0,
+            "end": 668.0,
+            "text": " All right, so this feels like it's a serious security issue."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 669.0,
+            "end": 670.0,
+            "text": " Yes?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 670.0,
+            "end": 672.0,
+            "text": " Let me bust a few myths for you."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 673.0,
+            "end": 685.0,
+            "text": " Point number one, that hacker that I mentioned before needs to have complete access to the inside information of the deep neural network actually does not need to have complete information on the neural network."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 686.0,
+            "end": 689.0,
+            "text": " Does not need to know anything at all about that neural network."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 690.0,
+            "end": 704.0,
+            "text": " And some of my collaborators showed that you can just look at that neural network as a black box and just be able to ask questions and get answers is enough to synthesize a picture like this."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 705.0,
+            "end": 709.0,
+            "text": " To me, it looks like there are two guys happily skiing up in the mountains."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 710.0,
+            "end": 713.0,
+            "text": " There's no question to me that that's what this picture represents."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 714.0,
+            "end": 723.0,
+            "text": " But then I look at the deep neural network and there is a neuron there corresponding to dog that says 91% higher than all the others."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 724.0,
+            "end": 732.0,
+            "text": " They had no information about how that neural network was trained, what data set was used, what the coefficients were, what the structure was."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 733.0,
+            "end": 734.0,
+            "text": " Just ask questions."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 736.0,
+            "end": 742.0,
+            "text": " All right, now I'm getting a little more concerned because it's not enough to protect the inside information of my network."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 744.0,
+            "end": 746.0,
+            "text": " Let me bust a second myth for you."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 747.0,
+            "end": 748.0,
+            "text": " I don't even need the hacker."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 749.0,
+            "end": 753.0,
+            "text": " I don't even need that very skilled person."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 754.0,
+            "end": 761.0,
+            "text": " There are very few in the world and they're all in this community of trying to hack neural networks and they're very smart, much smarter than I am, and they're capable of doing this."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 762.0,
+            "end": 763.0,
+            "text": " I don't need them."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 764.0,
+            "end": 765.0,
+            "text": " Things are a lot more serious than that."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 766.0,
+            "end": 779.0,
+            "text": " Because people have looked inside ImageNet, the database of existing images, and you can find images that have not been hacked by any hacker, any gifted person with this insane ability of doing these things."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 780.0,
+            "end": 792.0,
+            "text": " And they were able to find pictures that this highly performant deep neural network, the one that has superhuman performance, the one that gets 99% of the answers correctly, more than a human would do."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 793.0,
+            "end": 799.0,
+            "text": " That's the same neural network that tells me that this thing here, number three, for example, it's a pretzel."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 801.0,
+            "end": 802.0,
+            "text": " Yeah, I see a mushroom."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 803.0,
+            "end": 804.0,
+            "text": " I might not know what kind of mushroom, but I do see a mushroom."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 805.0,
+            "end": 806.0,
+            "text": " This is not a butterfly, apparently."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 807.0,
+            "end": 808.0,
+            "text": " This is not a squirrel."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 809.0,
+            "end": 812.0,
+            "text": " Yes, I don't know that it's a fox squirrel, but it's a squirrel."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 813.0,
+            "end": 814.0,
+            "text": " It's not a sea lion."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 816.0,
+            "end": 820.0,
+            "text": " So, hopefully, you're starting getting concerned."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 820.0,
+            "end": 825.0,
+            "text": " This is why I said that sometimes asking the question, or actually having you ask the questions, is more important."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 826.0,
+            "end": 837.0,
+            "text": " Because what I want to do is have more people that ask these questions, because all of us can hopefully find better answers for the community, rather than focusing on me giving answers to some of these questions."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 838.0,
+            "end": 845.0,
+            "text": " So, this is particularly concerning to me, because it moves outside of the realm of just security."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 846.0,
+            "end": 847.0,
+            "text": " There's no hacker anymore."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 847.0,
+            "end": 848.0,
+            "text": " There's no malicious attacker."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 849.0,
+            "end": 852.0,
+            "text": " There's no getting possession of inside information of your network."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 853.0,
+            "end": 864.0,
+            "text": " So, if you are considering planning or dreaming about handing over your decision-making to deep neural network, you better start being concerned about safety and fairness, for example, issues."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 865.0,
+            "end": 876.0,
+            "text": " Especially, and here I have to make a distinction, of course, because if you're asking your deep neural network to make decisions about things that have no consequences, you're trying to do something that's not going to work."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 877.0,
+            "end": 886.0,
+            "text": " If you specialized individual pricing and asked me different price for priority boarding and privilege of getting my seat before others, who cares if you misclassify me?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 887.0,
+            "end": 891.0,
+            "text": " What's the worst thing that can happen? I'm sitting in the back of the plane in the middle seat. I can live with that."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 892.0,
+            "end": 899.0,
+            "text": " It changes if there are really substantial consequences to the mistakes of this network."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 899.0,
+            "end": 902.0,
+            "text": " And I don't care if the number of mistakes is smaller."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 903.0,
+            "end": 909.0,
+            "text": " I get particularly concerned if it makes a mistake on something that no other human on earth would make a mistake on."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 910.0,
+            "end": 911.0,
+            "text": " That's what I get concerned about."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 912.0,
+            "end": 915.0,
+            "text": " And the mistakes they make is much, much larger than any human could do."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 916.0,
+            "end": 929.0,
+            "text": " Topics, actions, things like autonomous driving, insurance-influenced medical treatment selection, employment hiring decisions, prison probation approval, pricing for large equity, mortgage."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 930.0,
+            "end": 933.0,
+            "text": " Life-changing decisions."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 934.0,
+            "end": 943.0,
+            "text": " Let's be careful as we move into handing over decision-making to deep neural network when we're talking about very big consequences on errors."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 944.0,
+            "end": 948.0,
+            "text": " All right, so what can we do about it?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 949.0,
+            "end": 953.0,
+            "text": " This is topic for research for a whole community, in my opinion."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 954.0,
+            "end": 961.0,
+            "text": " And my goal here is just to get more and more people interested in doing research here because we need a whole village of people working on this."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 962.0,
+            "end": 964.0,
+            "text": " I'm going to start small."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 965.0,
+            "end": 969.0,
+            "text": " I'm going to mention a few things that we are doing as just part of a big village."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 969.0,
+            "end": 975.0,
+            "text": " And the whole session today showed all the really valuable and very important contributions that people have been doing."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 976.0,
+            "end": 998.0,
+            "text": " To me, for example, if I need to start building trust on someone, let's forget deep neural network, even a person that talks to me, the very first necessary condition, not sufficient, just necessary, but starting point is that, well, this person better know and better be able to say what they don't know."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 999.0,
+            "end": 1004.0,
+            "text": " If they want to start building any chance of trust from me."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1006.0,
+            "end": 1013.0,
+            "text": " So for me, raising awareness is particularly important, especially when you are planning about using deep neural network for decision-making."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1014.0,
+            "end": 1032.0,
+            "text": " And one of the things that we started doing or a whole community of people started doing is start defining what it could mean to have a lack of robustness, define and maybe develop tools that measure it and quantify it."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1033.0,
+            "end": 1045.0,
+            "text": " So the goal, the dream here is to have a tool that runs parallel to the deep neural network and it's about the same time would be able to tell me also something about how confident that answer is."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1046.0,
+            "end": 1053.0,
+            "text": " And I'm not just talking about reading the value of the last neuron that says 91% because we decided that's really not the value of confidence."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1054.0,
+            "end": 1062.0,
+            "text": " Something else, what if I start perturbing my input, like many people said today in the session, all of a sudden the answer changes."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1063.0,
+            "end": 1065.0,
+            "text": " If I see that that happens, maybe that's not trust worth it."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1066.0,
+            "end": 1068.0,
+            "text": " How large of a perturbation do I need to make before the answer changes?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1069.0,
+            "end": 1076.0,
+            "text": " Well, if I need to make a large perturbation before the answer changes completely, maybe I start, that's just a starting point for building the trust."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1077.0,
+            "end": 1078.0,
+            "text": " It doesn't mean that I'm going to trust."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1078.0,
+            "end": 1080.0,
+            "text": " So that's the goal."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1081.0,
+            "end": 1096.0,
+            "text": " Hopefully, this tool will be able to raise a flag, produce some warning for a small number of cases so that hopefully in that case, the human is still there being called up to look at that specific case."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1097.0,
+            "end": 1104.0,
+            "text": " There are not many fortunately because our highly performant deep neural network are so good that they get it right on so many times."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1104.0,
+            "end": 1111.0,
+            "text": " Great, so let's look at those mistakes and let's really have something else involved in those mistakes, hopefully."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1112.0,
+            "end": 1121.0,
+            "text": " So let me proceed now in this direction of trying to develop ways to measure and quantify this amount of perturbation."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1122.0,
+            "end": 1133.0,
+            "text": " And I'm going to give you first a graphical representation, then I'm going to give you a little bit of math, but really I'm trying to stay away from math because the more math I give you, the more you lose track of the key point, which is the trust."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1134.0,
+            "end": 1135.0,
+            "text": " The questions."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1136.0,
+            "end": 1150.0,
+            "text": " So if this is an ostrich label, and maybe that's associated with a specific vector, which has maybe all the amplitudes of the pixels on this picture."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1151.0,
+            "end": 1157.0,
+            "text": " This happens to be a very large dimensional space, which I cannot represent on this slide, so it's actually a point in a 2D space."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1158.0,
+            "end": 1159.0,
+            "text": " I apologize for that."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1159.0,
+            "end": 1166.0,
+            "text": " There might be a decision boundary and across that decision boundary I might have another label, maybe it's a chicken label, and there's many decision variables."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1167.0,
+            "end": 1172.0,
+            "text": " This is actually not to scale, imagine there's maybe a lot more space and things are closer or farther away."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1173.0,
+            "end": 1177.0,
+            "text": " We're also in a thousand if not million dimensional space, so there's millions of these decision boundaries around."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1178.0,
+            "end": 1180.0,
+            "text": " It's not so easy as it looks in this picture."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1181.0,
+            "end": 1190.0,
+            "text": " So if I start modifying this picture, I might end up somewhere close to the boundary, maybe just across with something crazy looking like that."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1191.0,
+            "end": 1197.0,
+            "text": " I'm sure that a lot of you that are in GAN have learned to appreciate the beauty of these crossed animals or things."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1198.0,
+            "end": 1207.0,
+            "text": " This is actually not, I don't know if it was generated by a GAN or whatever, I just searched on Google ostrich chicken and looked at whatever came out that looked strange."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1207.0,
+            "end": 1210.0,
+            "text": " I have no problem with this, this happens all the time."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1211.0,
+            "end": 1222.0,
+            "text": " Somewhere in between there, you're going to have something that even a human cannot tell, and actually I have no problem with this because a lot of times deep neural networks also have a problem with that, and they tell you they do have a problem."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1223.0,
+            "end": 1225.0,
+            "text": " In this case, maybe it's firing 55%."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1226.0,
+            "end": 1227.0,
+            "text": " That's not my issue."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1228.0,
+            "end": 1233.0,
+            "text": " My issue is the existence of other situations, and here I'm just showing the amount of perturbation on an axis so we can keep track of it."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1234.0,
+            "end": 1247.0,
+            "text": " A smaller perturbation so that I end up with something looking like exactly the same picture as before, so tiny perturbation that I cannot tell the difference, now it gets classified really, really, really confidently as a vacuum cleaner."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1248.0,
+            "end": 1249.0,
+            "text": " That's what I have a problem with."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1250.0,
+            "end": 1253.0,
+            "text": " On these boundaries, there are situations like that."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1254.0,
+            "end": 1257.0,
+            "text": " They're not very common, but they can exist, and people have shown the existence."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1258.0,
+            "end": 1260.0,
+            "text": " They're called attacks, like I mentioned before."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1260.0,
+            "end": 1267.0,
+            "text": " Let's put that distance here on this plot, and now let's look for this ball."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1268.0,
+            "end": 1274.0,
+            "text": " A lot of people mentioned balls today, and here I am showing this other representation of exactly the same thing."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1275.0,
+            "end": 1278.0,
+            "text": " How large of a perturbation do you need to get to the closest boundary?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1279.0,
+            "end": 1289.0,
+            "text": " If we can measure that, that's possibly an indication for how much robustness you might have in the perturbation of your specific, this is specific, it's input specific, input specific, input specific, input specific, input specific."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1290.0,
+            "end": 1292.0,
+            "text": " There's not a single ball that works for all the inputs."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1293.0,
+            "end": 1298.0,
+            "text": " Every single input has its own ball because it might be closer to a nearby boundary."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1299.0,
+            "end": 1300.0,
+            "text": " That's very important to keep in mind."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1301.0,
+            "end": 1306.0,
+            "text": " So it turns out that this can actually be measured, but it turns out it's extremely expensive to do it exactly."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1307.0,
+            "end": 1308.0,
+            "text": " People have done it."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1309.0,
+            "end": 1310.0,
+            "text": " There's this loop-like algorithm that does it for you."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1311.0,
+            "end": 1313.0,
+            "text": " On a very small network, 300 neurons, what can you do?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1314.0,
+            "end": 1315.0,
+            "text": " Think about what you can do with 300 neurons."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1316.0,
+            "end": 1317.0,
+            "text": " Not ImageNet."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1318.0,
+            "end": 1319.0,
+            "text": " It takes three hours."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1321.0,
+            "end": 1329.0,
+            "text": " So this is far from my goal of running the deep neural network assessment and then running also this tool in parallel and getting a level of confidence."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1330.0,
+            "end": 1334.0,
+            "text": " A decision maker might not want to wait these three hours."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1335.0,
+            "end": 1348.0,
+            "text": " So if you start thinking about what you should do as a research, I mean improving the speed for the evaluation of these whatever measures or scores for robustness is a great thing to do."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1349.0,
+            "end": 1352.0,
+            "text": " So Lily is my graduate student who started looking at these issues."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1353.0,
+            "end": 1366.0,
+            "text": " And one of the first thing that she did is try to find some theoretical result that linked this radius of this ball, minimum perturbation, P-norm to the closest boundary."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1367.0,
+            "end": 1370.0,
+            "text": " And she was able to relate it to the Lipschitz constant without going too much into details."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1371.0,
+            "end": 1373.0,
+            "text": " I promised no math, and here I am showing a math I couldn't resist."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1374.0,
+            "end": 1392.0,
+            "text": " But if basically you start thinking very, very intuitively, please apologize for the people that are technical in the field, but something about steepness of the activation functions and high steepness, very, very steep activation function seems to be a bad thing from what we've seen."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1393.0,
+            "end": 1396.0,
+            "text": " And I have developed some kind of intuition for why that might be the case."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1397.0,
+            "end": 1400.0,
+            "text": " Maybe I don't want to say it yet on a video recording, but you can ask me later."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1400.0,
+            "end": 1407.0,
+            "text": " So once she has established this theorem, the next question is how do I actually compute this value?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1408.0,
+            "end": 1411.0,
+            "text": " So the first thing that she did is, oh, let's just use some sampling, for example."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1412.0,
+            "end": 1414.0,
+            "text": " Let's sample around the ball and try to get an idea for how large that is."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1415.0,
+            "end": 1419.0,
+            "text": " Let me emphasize, and I put it in red, that, oh, no, I didn't put it in red."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1420.0,
+            "end": 1421.0,
+            "text": " I'll put it right on the next slide."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1422.0,
+            "end": 1424.0,
+            "text": " This is an estimation of that ball."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1425.0,
+            "end": 1428.0,
+            "text": " Estimation means that you're accepting the fact that the ball is small."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1428.0,
+            "end": 1431.0,
+            "text": " Estimation means that you accept the risk that it might be incorrect."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1432.0,
+            "end": 1437.0,
+            "text": " So let me show you how well it works, and let me show you also why sometimes it doesn't."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1438.0,
+            "end": 1443.0,
+            "text": " Because if I want to build trust, I need to show you what I don't know and when things don't work."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1444.0,
+            "end": 1448.0,
+            "text": " So these are different databases with different examples."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1449.0,
+            "end": 1456.0,
+            "text": " There are different attacks, and this is the amount of perturbation that these specific attacks needed to impose in order to get a misclassification."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1456.0,
+            "end": 1462.0,
+            "text": " That looks very much like the same image to a human because these are very small numbers, very small perturbations."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1463.0,
+            "end": 1472.0,
+            "text": " This score here, the clever score, is Lily's score in terms of using sampling and extreme value theory to try to get an estimate for that number."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1473.0,
+            "end": 1476.0,
+            "text": " And they're similar, so we're happy in terms of that."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1477.0,
+            "end": 1483.0,
+            "text": " They are supposed to be smaller because you're trying to estimate the minimum perturbation before you get a misclassification."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1483.0,
+            "end": 1492.0,
+            "text": " And they are always smaller or similar except for at least this case that we were able to find, and we looked for it on purpose because I knew it was going to happen, and there it is."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1493.0,
+            "end": 1496.0,
+            "text": " Where in this case it's slightly larger, so that shows you that it is an estimation."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1497.0,
+            "end": 1506.0,
+            "text": " So it gives an indication, it's something that can use it to raise a flag, warning, warning, it doesn't mean anything else but just be careful, look closely with other tools to that specific input."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1507.0,
+            "end": 1520.0,
+            "text": " So the next thing that she did, and a lot of people did in the literature, and I'm really happy that this is moving in this direction, is what if we give up some of our desire to estimate the exact number,"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1521.0,
+            "end": 1530.0,
+            "text": " and we try to look for a more conservative number, maybe even two or three times smaller radius, but we guarantee it, it's a lower bound."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1531.0,
+            "end": 1538.0,
+            "text": " That's also an interesting direction for research that I encourage people to take, and Lili also moved in that direction."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1539.0,
+            "end": 1551.0,
+            "text": " So that was the estimation, I'm trying to progress some history here on things, and she started looking into this robustness certification, which is basically trying to find this lower bound guarantee,"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1552.0,
+            "end": 1566.0,
+            "text": " and because this robustness seems to have to do with steepness and slope of these activation functions, then she started with very simple activation function that had only two slopes, flat and another slope, the ReLU."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1567.0,
+            "end": 1580.0,
+            "text": " And in that case she started bounding locally each activation function with two linear bounds, the same up and down, and then propagating them through and making the epsilon, the perturbation larger and larger, and then she started to do this."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1581.0,
+            "end": 1583.0,
+            "text": " And this is the way that we measure the number until you get an overlap."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1584.0,
+            "end": 1592.0,
+            "text": " I don't want to go too much into details, there are many things that I want to mention, but the bottom line, I think looking at how well it works is probably more interesting."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1593.0,
+            "end": 1603.0,
+            "text": " I'm showing here small examples, these are small examples, two layers, 20 neurons, four different norms, different ways of measuring that ball."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1603.0,
+            "end": 1610.0,
+            "text": " As a reference, what did we use? Of course we used ReLUplex, it can be done because these are small examples."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1611.0,
+            "end": 1614.0,
+            "text": " Remember, it's expensive, maybe it takes three hours just for running one of them."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1615.0,
+            "end": 1631.0,
+            "text": " It can be done only for infinity norm, not for the other p-norms, so for those we had to look for other references, for example, this linear programming approach, which doesn't give you the exact value, but it gives you a lower bound, and a decent one, maybe it's far off a factor of two from the actual value."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1632.0,
+            "end": 1640.0,
+            "text": " And her technique that I just described before about producing linear bounds and activation functions and propagating them, does pretty well compared to that."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1641.0,
+            "end": 1651.0,
+            "text": " Pretty much for a lower bound that gives up a factor of two to four, meaning that two to four is a smaller radius of the perturbation compared to the exact number,"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1652.0,
+            "end": 1667.0,
+            "text": " she was able to complete the computation in a time that is 12,000 times faster than ReLUplex, and maybe for a similar number in the bound as LP, she was able to do it two orders of magnitude faster."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1668.0,
+            "end": 1676.0,
+            "text": " For three layers, things get better, six million faster than ReLUplex, a thousand times faster than LP."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1677.0,
+            "end": 1679.0,
+            "text": " Speed is important, right? Remember the goal."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1680.0,
+            "end": 1691.0,
+            "text": " We need to provide something that you can run in parallel to your neural network so that for each point you run, you also get a really better indication if you can trust it or not."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1692.0,
+            "end": 1698.0,
+            "text": " So in summary, well, it does good quality of the bound close to LP result, much faster."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1698.0,
+            "end": 1701.0,
+            "text": " What happens if you start scaling, go even higher?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1702.0,
+            "end": 1710.0,
+            "text": " Well, we were able to go up to seven layers, a thousand neurons for each layer, which is larger than that, but definitely not at the scale of ImageNet."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1711.0,
+            "end": 1714.0,
+            "text": " And this is where a lot of research, in my opinion, needs to happen."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1715.0,
+            "end": 1729.0,
+            "text": " Because right now we are about maybe 10 to 15 seconds, which is the time it takes to certify a specific answer and give you a very good indication, a lower bound certified for the amount of perturbation you can afford before you have a potential misclassification."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1730.0,
+            "end": 1733.0,
+            "text": " So it depends on what is my goal here, what I'm making a decision on."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1734.0,
+            "end": 1737.0,
+            "text": " If I'm making a decision on boarding priority, I couldn't care less."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1737.0,
+            "end": 1738.0,
+            "text": " I mean, really."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1739.0,
+            "end": 1751.0,
+            "text": " But if I'm making a decision about diagnosis, I'm making a decision about something more substantial, I'm definitely willing to wait 10 seconds to verify, even more than 10 seconds, in my opinion."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1752.0,
+            "end": 1758.0,
+            "text": " So she chose to move in a different direction instead of improving speed, which I think needs to happen."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1759.0,
+            "end": 1765.0,
+            "text": " She started expanding the technique with other collaborators in the group to other kind of activation functions, more generic activation functions."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1766.0,
+            "end": 1771.0,
+            "text": " Instead of using the same linear bound for below and above, she started propagating two different bounds."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1772.0,
+            "end": 1773.0,
+            "text": " That seems to work."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1774.0,
+            "end": 1776.0,
+            "text": " And then you can handle different kind of activation functions."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1777.0,
+            "end": 1781.0,
+            "text": " Then a really brilliant undergraduate student, undergraduate student, I'm so happy."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1781.0,
+            "end": 1786.0,
+            "text": " Undergraduate students are contributing to research in this field in a way that I've never seen in my career before."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1787.0,
+            "end": 1791.0,
+            "text": " I've been in many fields, and undergraduates, all it takes is to be smart to be in this field."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1792.0,
+            "end": 1793.0,
+            "text": " This is a good thing for the field."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1794.0,
+            "end": 1796.0,
+            "text": " So let me introduce you to Akilan here."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1797.0,
+            "end": 1805.0,
+            "text": " Akilan was able to extend these results, producing bounds, certified bounds, to convolutional neural network."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1805.0,
+            "end": 1813.0,
+            "text": " And instead of propagating this linear bounds, since we have a convolutional neural network, he tried to use convolutional type of form for the bounds."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1814.0,
+            "end": 1816.0,
+            "text": " I want to keep it short."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1817.0,
+            "end": 1820.0,
+            "text": " So I'm going to move very quickly to final remarks."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1821.0,
+            "end": 1830.0,
+            "text": " First of all, I'm really happy that the community is finally beginning to understand the issue, that there is a question, and start looking into measuring robustness."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1831.0,
+            "end": 1834.0,
+            "text": " There's a lot of people that have been producing very interesting measures."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1835.0,
+            "end": 1843.0,
+            "text": " I'm also very happy that the people outside of our community are beginning to understand the issue, because our community has to reach outside."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1844.0,
+            "end": 1852.0,
+            "text": " It's extremely important, because the decision makers that are considering using deep neural networks to make their decisions are not experts of machine learning."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1853.0,
+            "end": 1860.0,
+            "text": " And this is my problem, when they don't know anything about all of these things that are going on inside, and they want to trust them completely."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1861.0,
+            "end": 1862.0,
+            "text": " That's where I get concerned."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1862.0,
+            "end": 1874.0,
+            "text": " So I'm really happy that people outside the community are beginning to appreciate the fact that there are situations where things might not be as nice as we would like them to be, and there is more research that needs to be done to improve that."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1875.0,
+            "end": 1890.0,
+            "text": " I'm also very happy that the community is beginning to develop tools, because this is absolutely needed in my opinion, that can help these users not only get an answer, but also get an assessment for how much they can trust that answer."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1890.0,
+            "end": 1902.0,
+            "text": " And IBM has been doing a great job, has been a fantastic collaborator in terms of doing this, because they've been developing tools in parallel with us, with these papers that we've been publishing, and deploying these tools for people to use."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1903.0,
+            "end": 1907.0,
+            "text": " Where you can quickly assess and get an idea, and get a flag, a warning."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1908.0,
+            "end": 1912.0,
+            "text": " Is this an answer I can trust, or do I need to think harder about this specific input?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1913.0,
+            "end": 1915.0,
+            "text": " All right, so let me summarize."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1916.0,
+            "end": 1921.0,
+            "text": " For me, very important to raise awareness that there are some potential issues."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1922.0,
+            "end": 1926.0,
+            "text": " The definition of performance is something that I hope you understood."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1927.0,
+            "end": 1930.0,
+            "text": " It's not a single way of measuring that we need to look at."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1931.0,
+            "end": 1932.0,
+            "text": " There are many more ways of measuring."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1933.0,
+            "end": 1937.0,
+            "text": " We started defining robustness, for example, looking at the size of perturbation."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1937.0,
+            "end": 1939.0,
+            "text": " I welcome many other definitions."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1940.0,
+            "end": 1943.0,
+            "text": " Please, everyone that is involved or wants to get involved, there's a lot of space here."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1944.0,
+            "end": 1954.0,
+            "text": " Very important that you also think about computing it fast, whatever you do, because otherwise users will not use it, and then you defeat the purpose."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1955.0,
+            "end": 1964.0,
+            "text": " And most importantly, I think I would like, there's one thing that deep neural network, even the highest performing deep neural network, haven't learned to do yet."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1964.0,
+            "end": 1977.0,
+            "text": " And they really need, in my opinion, to learn to admit what they don't know or what they might not be sure about."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1978.0,
+            "end": 1979.0,
+            "text": " That's my final message."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1980.0,
+            "end": 1981.0,
+            "text": " Thank you."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1995.0,
+            "end": 1997.0,
+            "text": " What is the natural scenario?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 1998.0,
+            "end": 2001.0,
+            "text": " Do you have any idea what we are doing with this task?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2002.0,
+            "end": 2003.0,
+            "text": " Is it background?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2004.0,
+            "end": 2014.0,
+            "text": " Do I have an idea for how these, there's a whole community of attackers that have pretty good ideas on how they actually do this."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2015.0,
+            "end": 2016.0,
+            "text": " And it's a variety of reasons."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2017.0,
+            "end": 2019.0,
+            "text": " Some of them, for example, have to do with the fact."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2019.0,
+            "end": 2022.0,
+            "text": " Yes, I said before that I wouldn't say it publicly, maybe I said."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2023.0,
+            "end": 2025.0,
+            "text": " Well, when people do training, for example, what do they do?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2026.0,
+            "end": 2035.0,
+            "text": " They typically use activation functions with very small slopes because it's easier to train because you always know which way to go."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2036.0,
+            "end": 2038.0,
+            "text": " But those produce network that don't give very clear answers."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2039.0,
+            "end": 2042.0,
+            "text": " They give you 55, 57, 60% firing."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2043.0,
+            "end": 2045.0,
+            "text": " Users love to see 91%."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2045.0,
+            "end": 2051.0,
+            "text": " So, what they do is once they're done, almost done training, they increase up those slopes of the activation functions and they make them much steeper."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2052.0,
+            "end": 2057.0,
+            "text": " So, that means that all of a sudden, something that was maybe firing at 60% is now firing at 91%."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2058.0,
+            "end": 2062.0,
+            "text": " So, that means that sometimes we're doing it to ourselves."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2063.0,
+            "end": 2072.0,
+            "text": " Now we have a network that answers more confidently, but that means we expose it to also making more mistakes on things that shouldn't be."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2072.0,
+            "end": 2073.0,
+            "text": " There are other mechanisms."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2074.0,
+            "end": 2084.0,
+            "text": " There are mechanisms where, for example, the attackers exploit part of the image that we as humans are not sensible to."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2085.0,
+            "end": 2092.0,
+            "text": " So, it could be that you look at the spectrum, the frequency components that we're not used to or not capable of looking at very easily."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2093.0,
+            "end": 2095.0,
+            "text": " You can hide these variations in different places."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2096.0,
+            "end": 2101.0,
+            "text": " There are situations where deep neural network may be used to look at the frequency components."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2102.0,
+            "end": 2112.0,
+            "text": " So, for example, if we recognize that one specific animal might have a specific feature and only that animal in all those millions of pictures, only that animal has that specific feature."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2113.0,
+            "end": 2118.0,
+            "text": " If it recognizes that, it's going to look for that specific feature only and if it finds it, it says that's that animal."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2119.0,
+            "end": 2131.0,
+            "text": " Now, if that feature is, for example, I don't know, a triangular ear and there's only one animal in the world that has that, what happens if there's another animal that gets in a fight and someone is biting off a piece of the ear and then it ends up being triangular?"
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2132.0,
+            "end": 2136.0,
+            "text": " The neural network will see the triangular ear and will say, oh, it's an ostrich."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2137.0,
+            "end": 2143.0,
+            "text": " No, it's not. A human would not say that. It would say it's a dog with an ear that has been bitten off."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2144.0,
+            "end": 2146.0,
+            "text": " So, there's so many failure mechanisms."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2147.0,
+            "end": 2149.0,
+            "text": " The more I look into it, the more I discover more."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2150.0,
+            "end": 2158.0,
+            "text": " It's like making a list of all these failure mechanisms is not the way to go, in my opinion, because there will be always more and more that people can find or people can invent."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2159.0,
+            "end": 2161.0,
+            "text": " This is why I decided to not even get into that fight."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2162.0,
+            "end": 2166.0,
+            "text": " I just got into the, let's measure the robustness. Let's try to provide an assessment."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2167.0,
+            "end": 2174.0,
+            "text": " Yeah, I guess my question is, I mean, those images are very interesting, like the natural, actually, to get this classified."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2175.0,
+            "end": 2186.0,
+            "text": " So, I wonder if people have started looking at what are the differences between those images and those machine manipulated images or machine prepared images."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2187.0,
+            "end": 2191.0,
+            "text": " There are. There are people looking at them. Yes, there's different ways to plot."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2191.0,
+            "end": 2197.0,
+            "text": " You can just look at the noise that was applied. You can try to look at which neurons are more, are firing more or less."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2198.0,
+            "end": 2200.0,
+            "text": " You can do maps of which neurons are responsible and what they're looking."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2201.0,
+            "end": 2210.0,
+            "text": " You can see what the neural network is looking at in the picture and do a heat map to understand what made it or where at least the problem might be."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2211.0,
+            "end": 2215.0,
+            "text": " I am trying to be vague on purpose because I don't have answers myself."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2215.0,
+            "end": 2221.0,
+            "text": " And I don't think that all of these people that are looking at these answers have already answers."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2222.0,
+            "end": 2225.0,
+            "text": " These are tools that they're developing to try to get to answers and understand."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2229.0,
+            "end": 2232.0,
+            "text": " But that itself to me is concerning that we don't know these things."
+        },
+        {
+            "title": "",
+            "video_no": "2",
+            "start": 2245.0,
+            "end": 2247.0,
+            "text": " So, I hope we have made that sense."
+        }
+    ],
+    "text": " Our next speaker is Professor Luca D'Antonio from MIT. Luca has a PhD from UC Berkeley in 2003. Luca has been working on many research areas, spanning from numerical techniques to deep neural network-based applications. Today he is going to talk about how to quantify the lack of robustness in deep neural networks. Let's welcome. Thank you. Thank you, Sajjad, for the kind introduction. So, first and most importantly, I would like to acknowledge the very crucial contributions of my senior graduate student, Sui Wei Lili. Lili could not be here. She's traveling internationally. I really wanted her to be able to present her work. I would also like to acknowledge the precious contribution of my collaborators at IBM. Sajjad is one of them, Pin Yu. A lot of other collaborators, students, colleagues, funding from IBM AI Lab and MIT Quest for Artificial Intelligence. I have to apologize. I could not attend the beginning of this session. What I have to say, I'm guessing, is not going to be that different from what some talks had to say at the very beginning. I have seen my colleague, Alexander Magri, giving fantastic talks before. I have to say that I agree on everything that he says, and you probably recognize a lot of the things that he said in my talk. That is to say that, you know, it's the last session. It's the last talk. I will not be offended if you decided to start your weekend early. I've also decided to target a different audience, at least a different audience than what I've seen done in other talks at this conference. A non-technical audience, because, as you can see, my title is a question. And I think that when it comes to this topic, the questions are more important than the answers. And that is because I, myself, my group, and probably a lot of people in the community, if not all of us, still don't have very clear answers. So I'm going to keep it high level. It's also good, because right before lunch, a lot of math might be problematic. So here's our good friend, the neural network, a collection of neurons with weights and activation functions that you can use to do pretty much anything these days. But, for example, they can be used to do image classification. We know that performance gets better and better the more training data you have. We've heard this a million times. Here's one more time from me. But how many times do you stop thinking about what it means, performance? What people actually measure? A lot of my talk is about what should we measure? So what typically is measured is the number of errors or the percentage of errors, especially when compared to what a human could do. And maybe 20 years ago, things were not going very well for neural networks. Yes, they've been around for 20 years for those of you that were not born at that time. Maybe a human could do 95% accuracy, meaning number of correct guesses or classifications out of 100. And a neural network might be able to do only 30%, 40%, 50%, I don't know, something like that. Things kept getting better and better. Eventually, they saturated. I apologize for the contrast here, not very visible. But again, fortunately, if you're an optimistic, maybe not so fortunately, if you're like me, more of a skeptical person, things started getting better again. So much better, meaning again, number of errors or percentage error that we started getting better than humans. So out of 100, a very highly performant deep neural network could, for example, get 99 things right, just make one mistake. A human still 95%, so five mistakes. So what do you choose? Well, of course, we choose the deep neural network for any of our decision making from now on. So they are quickly becoming what I would call our hero. The neural network is coming to do everything for us, as I was mentioning before, from image classification to object detection to natural language processing. So already, most of us are dreaming to have them drive our cars, hire our people, invest in the stock market for us, so on and so forth. But I would like to bring back the question that I mentioned before, what does it mean to be better? And what I mentioned before is something that will highlight a dark side of our hero, potentially, or at least let's have some questions about this. So what we count is the number of errors. But do we ever stop and look at those errors? I would like to stop and look at those errors. So, for instance, yes, it's true that this very highly performant deep neural network makes very few errors. But, well, I don't know, that one error that they make, maybe that's a very difficult case and no human would ever make a good classification on that specific input. Okay? Or maybe there are very few humans that would be able to guess it right on those specific cases that a deep neural network gets wrong. But how would you react right now if I were to give you examples of errors that the deep neural network makes very highly performant and no human on earth would ever make an error on that specific input? Specific input is the key word here, specific input. So we should actually try to look at those. And also how about, okay, maybe we just stick with errors that both the deep neural network and the human make. Can we look at how big those errors are? So what if a human, yes, makes an error, but it's not that big? Well, a deep neural network makes a huge mistake on that specific case. How would you react in that case? What would you prefer? These are questions we should ask. And they go beyond math, in my opinion. All right, so let me start digging in and show you some images. You probably, if you are in the community, you have seen all of these images and you have seen where I'm going. If you were in a Madrid task, a talk today, you know where I'm going. But don't need to answer, just answer to yourself what you think this is. I'm guessing that a lot of you might conclude this is an ostrich. Good for you. The first time I saw it, I wasn't really sure, maybe because I'm not a native speaker. It's about the language as well. But definitely I was able to conclude it's some kind of bird. And no question in my mind, and most likely no question in anybody's mind in this audience, this is at least an animal. Well, good for us. The highly performant deep neural network agrees completely with us and extremely confident tells us it's an ostrich. What about this one? Well, if you ask me, I would tell you, well, now that I learned that that's an ostrich, this is an ostrich too. Actually, it seems like it's the same ostrich to me. How would you react if I told you that that same highly performant deep neural network that gets fewer errors than humans tells me it's a unicycle? Particularly concerned about the fact that it's not even the mistake this neural network makes, this superhuman deep neural network makes a mistake. And it makes a mistake that it's not even another kind of bird. It's not even an animal. It's a unicycle. It's not even an animal. So I'm upset about this. I'm also upset about the second thing. If you look at the last neuron, the last layer that is responsible for this assertion, corresponds to an ostrich, it's happily firing, extremely confident, just as confidently as before that that's an ostrich. And turning to the fact that it's a human, it's a human. It's extremely confident, just as confidently as before that that's an ostrich. And to me, there's nothing worse when you're trying to build trust than someone who says something wrong extremely confidently and thinking they're right. That's very upsetting. Or at least, it doesn't make me want to trust that thing or person or whatever that is. All right, I said a lot of negative things about deep neural network. It's about time I say something positive. So let me try to defend this. Well, this is the very, very clever work of some extremely gifted hacker that had managed to get information, inside information on that specific deep neural network, and knows the structure, knows the number of layers, knows the coefficients, knows everything about that neural network, and is able to exploit very cleverly all of those things. This is called an attack. All right, so it's not something that happens every day. You need a hacker that has all of this information. This means that the people that started worrying about this are the security people. Because there's an attacker, there's a hacker, and they started thinking about what can happen, for example, if your self-driving car gets hacked and it doesn't recognize stop signs anymore. If someone tries to kill you or something, well, this could be one way. Unlikely, but possible. What if your Siri doesn't recognize what you're saying? Because a hacker, again, gets in and has access to everything inside the deep neural network of your Siri phone or whatever you're using. People started designing glasses that you can wear, and deep neural network will think that this man here is actually this woman over here, just because they're wearing those special glasses. Students here at MIT were able to take a living animal like this turtle and just paint something over it and make deep neural network think that that's confidently a rifle. So it's not just an image problem where you change a few pixels. All right, so this feels like it's a serious security issue. Yes? Let me bust a few myths for you. Point number one, that hacker that I mentioned before needs to have complete access to the inside information of the deep neural network actually does not need to have complete information on the neural network. Does not need to know anything at all about that neural network. And some of my collaborators showed that you can just look at that neural network as a black box and just be able to ask questions and get answers is enough to synthesize a picture like this. To me, it looks like there are two guys happily skiing up in the mountains. There's no question to me that that's what this picture represents. But then I look at the deep neural network and there is a neuron there corresponding to dog that says 91% higher than all the others. They had no information about how that neural network was trained, what data set was used, what the coefficients were, what the structure was. Just ask questions. All right, now I'm getting a little more concerned because it's not enough to protect the inside information of my network. Let me bust a second myth for you. I don't even need the hacker. I don't even need that very skilled person. There are very few in the world and they're all in this community of trying to hack neural networks and they're very smart, much smarter than I am, and they're capable of doing this. I don't need them. Things are a lot more serious than that. Because people have looked inside ImageNet, the database of existing images, and you can find images that have not been hacked by any hacker, any gifted person with this insane ability of doing these things. And they were able to find pictures that this highly performant deep neural network, the one that has superhuman performance, the one that gets 99% of the answers correctly, more than a human would do. That's the same neural network that tells me that this thing here, number three, for example, it's a pretzel. Yeah, I see a mushroom. I might not know what kind of mushroom, but I do see a mushroom. This is not a butterfly, apparently. This is not a squirrel. Yes, I don't know that it's a fox squirrel, but it's a squirrel. It's not a sea lion. So, hopefully, you're starting getting concerned. This is why I said that sometimes asking the question, or actually having you ask the questions, is more important. Because what I want to do is have more people that ask these questions, because all of us can hopefully find better answers for the community, rather than focusing on me giving answers to some of these questions. So, this is particularly concerning to me, because it moves outside of the realm of just security. There's no hacker anymore. There's no malicious attacker. There's no getting possession of inside information of your network. So, if you are considering planning or dreaming about handing over your decision-making to deep neural network, you better start being concerned about safety and fairness, for example, issues. Especially, and here I have to make a distinction, of course, because if you're asking your deep neural network to make decisions about things that have no consequences, you're trying to do something that's not going to work. If you specialized individual pricing and asked me different price for priority boarding and privilege of getting my seat before others, who cares if you misclassify me? What's the worst thing that can happen? I'm sitting in the back of the plane in the middle seat. I can live with that. It changes if there are really substantial consequences to the mistakes of this network. And I don't care if the number of mistakes is smaller. I get particularly concerned if it makes a mistake on something that no other human on earth would make a mistake on. That's what I get concerned about. And the mistakes they make is much, much larger than any human could do. Topics, actions, things like autonomous driving, insurance-influenced medical treatment selection, employment hiring decisions, prison probation approval, pricing for large equity, mortgage. Life-changing decisions. Let's be careful as we move into handing over decision-making to deep neural network when we're talking about very big consequences on errors. All right, so what can we do about it? This is topic for research for a whole community, in my opinion. And my goal here is just to get more and more people interested in doing research here because we need a whole village of people working on this. I'm going to start small. I'm going to mention a few things that we are doing as just part of a big village. And the whole session today showed all the really valuable and very important contributions that people have been doing. To me, for example, if I need to start building trust on someone, let's forget deep neural network, even a person that talks to me, the very first necessary condition, not sufficient, just necessary, but starting point is that, well, this person better know and better be able to say what they don't know. If they want to start building any chance of trust from me. So for me, raising awareness is particularly important, especially when you are planning about using deep neural network for decision-making. And one of the things that we started doing or a whole community of people started doing is start defining what it could mean to have a lack of robustness, define and maybe develop tools that measure it and quantify it. So the goal, the dream here is to have a tool that runs parallel to the deep neural network and it's about the same time would be able to tell me also something about how confident that answer is. And I'm not just talking about reading the value of the last neuron that says 91% because we decided that's really not the value of confidence. Something else, what if I start perturbing my input, like many people said today in the session, all of a sudden the answer changes. If I see that that happens, maybe that's not trust worth it. How large of a perturbation do I need to make before the answer changes? Well, if I need to make a large perturbation before the answer changes completely, maybe I start, that's just a starting point for building the trust. It doesn't mean that I'm going to trust. So that's the goal. Hopefully, this tool will be able to raise a flag, produce some warning for a small number of cases so that hopefully in that case, the human is still there being called up to look at that specific case. There are not many fortunately because our highly performant deep neural network are so good that they get it right on so many times. Great, so let's look at those mistakes and let's really have something else involved in those mistakes, hopefully. So let me proceed now in this direction of trying to develop ways to measure and quantify this amount of perturbation. And I'm going to give you first a graphical representation, then I'm going to give you a little bit of math, but really I'm trying to stay away from math because the more math I give you, the more you lose track of the key point, which is the trust. The questions. So if this is an ostrich label, and maybe that's associated with a specific vector, which has maybe all the amplitudes of the pixels on this picture. This happens to be a very large dimensional space, which I cannot represent on this slide, so it's actually a point in a 2D space. I apologize for that. There might be a decision boundary and across that decision boundary I might have another label, maybe it's a chicken label, and there's many decision variables. This is actually not to scale, imagine there's maybe a lot more space and things are closer or farther away. We're also in a thousand if not million dimensional space, so there's millions of these decision boundaries around. It's not so easy as it looks in this picture. So if I start modifying this picture, I might end up somewhere close to the boundary, maybe just across with something crazy looking like that. I'm sure that a lot of you that are in GAN have learned to appreciate the beauty of these crossed animals or things. This is actually not, I don't know if it was generated by a GAN or whatever, I just searched on Google ostrich chicken and looked at whatever came out that looked strange. I have no problem with this, this happens all the time. Somewhere in between there, you're going to have something that even a human cannot tell, and actually I have no problem with this because a lot of times deep neural networks also have a problem with that, and they tell you they do have a problem. In this case, maybe it's firing 55%. That's not my issue. My issue is the existence of other situations, and here I'm just showing the amount of perturbation on an axis so we can keep track of it. A smaller perturbation so that I end up with something looking like exactly the same picture as before, so tiny perturbation that I cannot tell the difference, now it gets classified really, really, really confidently as a vacuum cleaner. That's what I have a problem with. On these boundaries, there are situations like that. They're not very common, but they can exist, and people have shown the existence. They're called attacks, like I mentioned before. Let's put that distance here on this plot, and now let's look for this ball. A lot of people mentioned balls today, and here I am showing this other representation of exactly the same thing. How large of a perturbation do you need to get to the closest boundary? If we can measure that, that's possibly an indication for how much robustness you might have in the perturbation of your specific, this is specific, it's input specific, input specific, input specific, input specific, input specific. There's not a single ball that works for all the inputs. Every single input has its own ball because it might be closer to a nearby boundary. That's very important to keep in mind. So it turns out that this can actually be measured, but it turns out it's extremely expensive to do it exactly. People have done it. There's this loop-like algorithm that does it for you. On a very small network, 300 neurons, what can you do? Think about what you can do with 300 neurons. Not ImageNet. It takes three hours. So this is far from my goal of running the deep neural network assessment and then running also this tool in parallel and getting a level of confidence. A decision maker might not want to wait these three hours. So if you start thinking about what you should do as a research, I mean improving the speed for the evaluation of these whatever measures or scores for robustness is a great thing to do. So Lily is my graduate student who started looking at these issues. And one of the first thing that she did is try to find some theoretical result that linked this radius of this ball, minimum perturbation, P-norm to the closest boundary. And she was able to relate it to the Lipschitz constant without going too much into details. I promised no math, and here I am showing a math I couldn't resist. But if basically you start thinking very, very intuitively, please apologize for the people that are technical in the field, but something about steepness of the activation functions and high steepness, very, very steep activation function seems to be a bad thing from what we've seen. And I have developed some kind of intuition for why that might be the case. Maybe I don't want to say it yet on a video recording, but you can ask me later. So once she has established this theorem, the next question is how do I actually compute this value? So the first thing that she did is, oh, let's just use some sampling, for example. Let's sample around the ball and try to get an idea for how large that is. Let me emphasize, and I put it in red, that, oh, no, I didn't put it in red. I'll put it right on the next slide. This is an estimation of that ball. Estimation means that you're accepting the fact that the ball is small. Estimation means that you accept the risk that it might be incorrect. So let me show you how well it works, and let me show you also why sometimes it doesn't. Because if I want to build trust, I need to show you what I don't know and when things don't work. So these are different databases with different examples. There are different attacks, and this is the amount of perturbation that these specific attacks needed to impose in order to get a misclassification. That looks very much like the same image to a human because these are very small numbers, very small perturbations. This score here, the clever score, is Lily's score in terms of using sampling and extreme value theory to try to get an estimate for that number. And they're similar, so we're happy in terms of that. They are supposed to be smaller because you're trying to estimate the minimum perturbation before you get a misclassification. And they are always smaller or similar except for at least this case that we were able to find, and we looked for it on purpose because I knew it was going to happen, and there it is. Where in this case it's slightly larger, so that shows you that it is an estimation. So it gives an indication, it's something that can use it to raise a flag, warning, warning, it doesn't mean anything else but just be careful, look closely with other tools to that specific input. So the next thing that she did, and a lot of people did in the literature, and I'm really happy that this is moving in this direction, is what if we give up some of our desire to estimate the exact number, and we try to look for a more conservative number, maybe even two or three times smaller radius, but we guarantee it, it's a lower bound. That's also an interesting direction for research that I encourage people to take, and Lili also moved in that direction. So that was the estimation, I'm trying to progress some history here on things, and she started looking into this robustness certification, which is basically trying to find this lower bound guarantee, and because this robustness seems to have to do with steepness and slope of these activation functions, then she started with very simple activation function that had only two slopes, flat and another slope, the ReLU. And in that case she started bounding locally each activation function with two linear bounds, the same up and down, and then propagating them through and making the epsilon, the perturbation larger and larger, and then she started to do this. And this is the way that we measure the number until you get an overlap. I don't want to go too much into details, there are many things that I want to mention, but the bottom line, I think looking at how well it works is probably more interesting. I'm showing here small examples, these are small examples, two layers, 20 neurons, four different norms, different ways of measuring that ball. As a reference, what did we use? Of course we used ReLUplex, it can be done because these are small examples. Remember, it's expensive, maybe it takes three hours just for running one of them. It can be done only for infinity norm, not for the other p-norms, so for those we had to look for other references, for example, this linear programming approach, which doesn't give you the exact value, but it gives you a lower bound, and a decent one, maybe it's far off a factor of two from the actual value. And her technique that I just described before about producing linear bounds and activation functions and propagating them, does pretty well compared to that. Pretty much for a lower bound that gives up a factor of two to four, meaning that two to four is a smaller radius of the perturbation compared to the exact number, she was able to complete the computation in a time that is 12,000 times faster than ReLUplex, and maybe for a similar number in the bound as LP, she was able to do it two orders of magnitude faster. For three layers, things get better, six million faster than ReLUplex, a thousand times faster than LP. Speed is important, right? Remember the goal. We need to provide something that you can run in parallel to your neural network so that for each point you run, you also get a really better indication if you can trust it or not. So in summary, well, it does good quality of the bound close to LP result, much faster. What happens if you start scaling, go even higher? Well, we were able to go up to seven layers, a thousand neurons for each layer, which is larger than that, but definitely not at the scale of ImageNet. And this is where a lot of research, in my opinion, needs to happen. Because right now we are about maybe 10 to 15 seconds, which is the time it takes to certify a specific answer and give you a very good indication, a lower bound certified for the amount of perturbation you can afford before you have a potential misclassification. So it depends on what is my goal here, what I'm making a decision on. If I'm making a decision on boarding priority, I couldn't care less. I mean, really. But if I'm making a decision about diagnosis, I'm making a decision about something more substantial, I'm definitely willing to wait 10 seconds to verify, even more than 10 seconds, in my opinion. So she chose to move in a different direction instead of improving speed, which I think needs to happen. She started expanding the technique with other collaborators in the group to other kind of activation functions, more generic activation functions. Instead of using the same linear bound for below and above, she started propagating two different bounds. That seems to work. And then you can handle different kind of activation functions. Then a really brilliant undergraduate student, undergraduate student, I'm so happy. Undergraduate students are contributing to research in this field in a way that I've never seen in my career before. I've been in many fields, and undergraduates, all it takes is to be smart to be in this field. This is a good thing for the field. So let me introduce you to Akilan here. Akilan was able to extend these results, producing bounds, certified bounds, to convolutional neural network. And instead of propagating this linear bounds, since we have a convolutional neural network, he tried to use convolutional type of form for the bounds. I want to keep it short. So I'm going to move very quickly to final remarks. First of all, I'm really happy that the community is finally beginning to understand the issue, that there is a question, and start looking into measuring robustness. There's a lot of people that have been producing very interesting measures. I'm also very happy that the people outside of our community are beginning to understand the issue, because our community has to reach outside. It's extremely important, because the decision makers that are considering using deep neural networks to make their decisions are not experts of machine learning. And this is my problem, when they don't know anything about all of these things that are going on inside, and they want to trust them completely. That's where I get concerned. So I'm really happy that people outside the community are beginning to appreciate the fact that there are situations where things might not be as nice as we would like them to be, and there is more research that needs to be done to improve that. I'm also very happy that the community is beginning to develop tools, because this is absolutely needed in my opinion, that can help these users not only get an answer, but also get an assessment for how much they can trust that answer. And IBM has been doing a great job, has been a fantastic collaborator in terms of doing this, because they've been developing tools in parallel with us, with these papers that we've been publishing, and deploying these tools for people to use. Where you can quickly assess and get an idea, and get a flag, a warning. Is this an answer I can trust, or do I need to think harder about this specific input? All right, so let me summarize. For me, very important to raise awareness that there are some potential issues. The definition of performance is something that I hope you understood. It's not a single way of measuring that we need to look at. There are many more ways of measuring. We started defining robustness, for example, looking at the size of perturbation. I welcome many other definitions. Please, everyone that is involved or wants to get involved, there's a lot of space here. Very important that you also think about computing it fast, whatever you do, because otherwise users will not use it, and then you defeat the purpose. And most importantly, I think I would like, there's one thing that deep neural network, even the highest performing deep neural network, haven't learned to do yet. And they really need, in my opinion, to learn to admit what they don't know or what they might not be sure about. That's my final message. Thank you. What is the natural scenario? Do you have any idea what we are doing with this task? Is it background? Do I have an idea for how these, there's a whole community of attackers that have pretty good ideas on how they actually do this. And it's a variety of reasons. Some of them, for example, have to do with the fact. Yes, I said before that I wouldn't say it publicly, maybe I said. Well, when people do training, for example, what do they do? They typically use activation functions with very small slopes because it's easier to train because you always know which way to go. But those produce network that don't give very clear answers. They give you 55, 57, 60% firing. Users love to see 91%. So, what they do is once they're done, almost done training, they increase up those slopes of the activation functions and they make them much steeper. So, that means that all of a sudden, something that was maybe firing at 60% is now firing at 91%. So, that means that sometimes we're doing it to ourselves. Now we have a network that answers more confidently, but that means we expose it to also making more mistakes on things that shouldn't be. There are other mechanisms. There are mechanisms where, for example, the attackers exploit part of the image that we as humans are not sensible to. So, it could be that you look at the spectrum, the frequency components that we're not used to or not capable of looking at very easily. You can hide these variations in different places. There are situations where deep neural network may be used to look at the frequency components. So, for example, if we recognize that one specific animal might have a specific feature and only that animal in all those millions of pictures, only that animal has that specific feature. If it recognizes that, it's going to look for that specific feature only and if it finds it, it says that's that animal. Now, if that feature is, for example, I don't know, a triangular ear and there's only one animal in the world that has that, what happens if there's another animal that gets in a fight and someone is biting off a piece of the ear and then it ends up being triangular? The neural network will see the triangular ear and will say, oh, it's an ostrich. No, it's not. A human would not say that. It would say it's a dog with an ear that has been bitten off. So, there's so many failure mechanisms. The more I look into it, the more I discover more. It's like making a list of all these failure mechanisms is not the way to go, in my opinion, because there will be always more and more that people can find or people can invent. This is why I decided to not even get into that fight. I just got into the, let's measure the robustness. Let's try to provide an assessment. Yeah, I guess my question is, I mean, those images are very interesting, like the natural, actually, to get this classified. So, I wonder if people have started looking at what are the differences between those images and those machine manipulated images or machine prepared images. There are. There are people looking at them. Yes, there's different ways to plot. You can just look at the noise that was applied. You can try to look at which neurons are more, are firing more or less. You can do maps of which neurons are responsible and what they're looking. You can see what the neural network is looking at in the picture and do a heat map to understand what made it or where at least the problem might be. I am trying to be vague on purpose because I don't have answers myself. And I don't think that all of these people that are looking at these answers have already answers. These are tools that they're developing to try to get to answers and understand. But that itself to me is concerning that we don't know these things. So, I hope we have made that sense."
+}

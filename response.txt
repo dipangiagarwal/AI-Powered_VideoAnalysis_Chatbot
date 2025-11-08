@@ -1,0 +1,5 @@
+So you want to know who the speaker of the deep learning session is? Well, according to the video chunks I have here, it's Professor Luca D'Antonio from MIT. He'll be talking about how to quantify the lack of robustness in deep neural networks.
+
+By the way, if you're interested in knowing more about what he's going to teach, you can check out his talk in video #2, which starts at 0 seconds and goes up until around 14 minutes. That's where he'll be discussing how to quantify the lack of robustness in deep neural networks.
+
+Would you like me to guide you to that specific video?

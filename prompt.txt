@@ -1,0 +1,10 @@
+
+here are video subtitle chunks containing video_titile, video_no, start time in seconds,end time in seconds, the text at that time :
+
+[{"title":"","video_no":"2","start":18.0,"end":24.0,"text":" Today he is going to talk about how to quantify the lack of robustness in deep neural networks."},{"title":"","video_no":"2","start":18.0,"end":24.0,"text":" Today he is going to talk about how to quantify the lack of robustness in deep neural networks."},{"title":"","video_no":"2","start":0.0,"end":5.0,"text":" Our next speaker is Professor Luca D'Antonio from MIT."},{"title":"","video_no":"2","start":0.0,"end":5.0,"text":" Our next speaker is Professor Luca D'Antonio from MIT."},{"title":"","video_no":"2","start":109.0,"end":114.0,"text":" That is to say that, you know, it's the last session. It's the last talk."}] 
+
+#to_json is a python method which help to create json file
+------------------------------------------------------------------------------------------
+
+"who is the speaker of deep learning session?"
+User asked this question related to the video chunks, you have to answer in human way(don't mention the above format, its just for you) where snd how much content is taught in which video (in which video and at what timestamp) and guide the user to go to that particular video. If user ask any unrelevant question, tell him that you can only answer the questions related to the course
